@@ -1,0 +1,15 @@
+# Android
+android-app/.gradle/
+android-app/gradle/
+android-app/app/build/
+android-app/local.properties
+*.iml
+
+# Go
+server/tunnel-server
+*.exe
+
+# Keystore
+*.keystore
+*.jks
+android-app/gradle.zip

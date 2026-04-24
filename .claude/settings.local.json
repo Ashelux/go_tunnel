@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod *)",
+      "Bash(apt-get update *)",
+      "Bash(apt-get install *)",
+      "Bash(go version *)",
+      "Bash(java -version)",
+      "Read(//opt/**)",
+      "Read(//usr/lib/**)",
+      "Bash(go get *)",
+      "Bash(go build *)",
+      "Bash(mkdir -p /opt/android-sdk/cmdline-tools)",
+      "Bash(curl -L -o cmdline-tools.zip \"https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip\")",
+      "Bash(unzip -q cmdline-tools.zip)",
+      "Bash(mv cmdline-tools *)",
+      "Bash(curl -L -o gradle.zip \"https://services.gradle.org/distributions/gradle-8.5-bin.zip\")",
+      "Bash(unzip -q gradle.zip)",
+      "Bash(netstat -tlnp)",
+      "Bash(ps *)",
+      "Bash(export ANDROID_SDK_ROOT=/opt/android-sdk)",
+      "Bash(keytool -genkey -v -keystore /dd/tunnel.keystore -alias tunnel -keyalg RSA -keysize 2048 -validity 10000 -storepass tunnelpass -keypass tunnelpass -dname \"CN=Tunnel\")",
+      "Bash(/opt/android-sdk/build-tools/34.0.0/apksigner sign *)",
+      "Bash(/opt/android-sdk/build-tools/34.0.0/apksigner verify *)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
